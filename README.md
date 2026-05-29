@@ -19,6 +19,16 @@ npm install
 cp .env.example .env
 ```
 
+`npm install` auto-runs `cloakbrowser install` via postinstall — downloads
+the patched Chromium binary (~700MB) to `~/.cloakbrowser/`.
+
+If postinstall fails (no network during install, etc.), run manually:
+
+```bash
+npx cloakbrowser install
+npx cloakbrowser info  # verify binary path + version
+```
+
 ## Inputs
 
 Drop these files under `./data/`:

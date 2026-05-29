@@ -1,10 +1,13 @@
 {
   "name": "miaoai-auto-reff",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MIAOAI multi-wallet referral fanout via cloakbrowser + Webshare proxy rotation. Multi-pool quota auto-failover. Sequential per worker, fresh browser per wallet.",
   "type": "module",
   "main": "runner.mjs",
   "scripts": {
+    "postinstall": "cloakbrowser install || echo 'cloakbrowser binary install skipped'",
+    "setup": "cloakbrowser install",
+    "info": "cloakbrowser info",
     "start": "node runner.mjs"
   },
   "dependencies": {
